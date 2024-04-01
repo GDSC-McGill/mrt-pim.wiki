@@ -4,7 +4,7 @@
 
 Welcome to the mrt-pim wiki! This project is the first of many projects
 in collaboration with other McGill University Clubs. In this case, we will
-be working hand in hand with the [MRT](https://www.mcgillrocketteam.com/) (Mcgill Rocket Team 🚀) club to create an
+be working hand in hand with the [MRT](https://www.mcgillrocketteam.com/) (McGill Rocket Team 🚀) club to create an
 inventory manager for all their printed circuit board's components 🖱️  .
 
 The GDSC Executive team would also like to express our appreciation and gratitude
@@ -15,11 +15,11 @@ on a real world application!💥
 
 ## What are we developing?
 
-The primary goal of this project is to develop a comprehensive inventory management application tailored specifically for the rocket team. This application is designed to streamline the management of their boards and components, enabling efficient tracking and organization of inventory. By integrating features such as receipt scanning and a versioning system, the application will provide a clear record of inventory changes, including who made specific modifications to which board. Additionally, the ability to log in and view these changes will enhance accountability and transparency within the team. Overall, this application aims to optimize the inventory management process for the rocket team, facilitating smoother operations and better project outcomes.
+The primary goal of this project is to develop a comprehensive inventory management application tailored specifically for the McGill rocket team. This application is designed to streamline the management of their boards and components, enabling efficient tracking and organization of inventory. By integrating features such as receipt scanning and a versioning system, the application will provide a clear record of inventory changes, including who made specific modifications to which board. Additionally, the ability to log in and view these changes will enhance accountability and transparency within the team. Overall, this application aims to optimize the inventory management process for the McGill rocket team, facilitating smoother operations and better project outcomes.
 
 ## How are we developing this? 🛠️ 
 
-To develop the inventory management web application for the McGill University rocket team, we are utilizing a modern technology stack and following best practices to ensure a robust and user-friendly application.
+To develop the inventory management web application for the McGill rocket team, we are utilizing a modern technology stack and following best practices to ensure a robust and user-friendly application.
 
 ### Technology Stack 💻 
 
