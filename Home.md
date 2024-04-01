@@ -17,11 +17,11 @@ on a real world application!💥
 
 The primary goal of this project is to develop a comprehensive inventory management application tailored specifically for the rocket team. This application is designed to streamline the management of their boards and components, enabling efficient tracking and organization of inventory. By integrating features such as receipt scanning and a versioning system, the application will provide a clear record of inventory changes, including who made specific modifications to which board. Additionally, the ability to log in and view these changes will enhance accountability and transparency within the team. Overall, this application aims to optimize the inventory management process for the rocket team, facilitating smoother operations and better project outcomes.
 
-## How are we developing this? :hammer_and_wrench:
+## How are we developing this? 🛠️ 
 
 To develop the inventory management web application for the McGill University rocket team, we are utilizing a modern technology stack and following best practices to ensure a robust and user-friendly application.
 
-### Technology Stack :computer:
+### Technology Stack 💻 
 
 - **Frontend and Backend**: We are using **[Next.js](https://nextjs.org/docs)**, a React framework that enables server-side rendering and static site generation, to build both the frontend and backend of our application. This allows for a seamless full-stack development experience.
 - **Database**: For our database, we are using **[PostgreSQL](https://www.postgresql.org/docs/)**, a powerful open-source relational database that offers reliability, performance, and advanced features.
@@ -29,7 +29,7 @@ To develop the inventory management web application for the McGill University ro
 - **Authentication**: For handling user authentication, we are integrating **[NextAuth.js](https://next-auth.js.org/getting-started/introduction)**, which simplifies building secure authentication flows in Next.js applications.
 - **UI Components**: For the user interface, we are leveraging **[shadcn/ui](https://ui.shadcn.com/docs)**, a React component library that provides a set of pre-designed components for building beautiful and responsive interfaces.
 
-### Development Approach :construction_worker:
+### Development Approach 👷🏽 
 
 - **TypeScript**: The entire application is being developed in **[TypeScript](https://www.typescriptlang.org/docs/)**, ensuring type safety and better developer experience.
 - **Version Control**: We are using **[Git](https://git-scm.com/doc)** for version control, with the codebase hosted on **[GitHub](https://docs.github.com/en)**. This allows for collaborative development and easy tracking of changes.
