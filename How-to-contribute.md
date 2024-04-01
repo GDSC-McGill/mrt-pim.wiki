@@ -1,4 +1,17 @@
-## Client Server Architecture
+## Welcome to the contribution guide
+
+Welcome to the contribution guide, make sure to read all of the sections to first understand the idea behind the code and also to understand the code structure of the application. This will ensure a great understanding of the app and will ease you into contributing to the application. 
+
+## Picking issues 🧭 
+
+The project is divided in **Milestones** as can be seen on the issues tab. Visit and look for issues that interest you. You can either decide to focus on a milestone and pick tasks specific to it or you can try to diversify and pick an issue from everywhere. If you have ideas for features or extra issues, make sure to contact one of the codeowners (who are in the `CODEOWNERS` file).
+
+🔴 some important notes:
+1. Make sure to look at dependant issues before start one ⚠️ 
+2. Make sure to look at similar code before starting an issue to see how it was done before. Code consistency is very important. 
+3. When you're ready to merge your changes, create a pull request and request a review from a codeowner or another team member. Make sure your PR description clearly outlines the changes and links back to the original issue.
+
+## Client Server Architecture 🌲 
 
 In this project, we adhere to a client-server architecture to separate concerns and ensure a modular and scalable application structure. Here's an overview of each component's role in the architecture:
 
@@ -28,12 +41,17 @@ folder in a Next.js project is designated for static files. Anything you put in 
 The src folder is the core of the application. It contains all the code for controllers, configurations, hooks and etc. Here is a detailed explanation for each of these folders:
 
 - **`app`**: This corresponds to the app directory as documented on the NextJs documentation page. Its structure is explained in detail over there so please, take the time to read up. 📖 
+
 - **`components`**: The components section contains another folder called `lib/ui` and in there we can find all the **`shadcn/ui`** components that were installed and used in this project. 
 
 🔴 **Before installing a new component, make sure that it is not present in the directory.** 🔴 
+
 - **`configuration`**: The configuration folder contains all configuration files for current dependencies (nextAuth, prisma) and future dependencies that will be installed in this project. Go take a look at the current files in there to better understand how prisma and nextAuth are setup. 
+
 - **`constants`**: This name is self explanatory. This folder will contain all the constants of our projects, whether it be in the form of functions or literal `const`, we will put them in there. 
+
 - **`controllers`**: The controllers folder is one of the most crucial folders in the repo as it will contain all of the server actions of this repo. Think of them as a set of methods that are executed on the server and that interact with services. Visit [NextJS's Server Action](https://nextjs.org/docs/app/building-your-application/data-fetching/server-actions-and-mutations) Doc page to learn more. 
+
 - **`errors`**: This folder will contain all the errors that can be thrown in the project. Defining project specific errors can be quite useful in order to organize the log of the application. Everyone should be aware of the different types of errors that can happen and how to mitigate them. ⚠️ Therefore make sure to look at this folder regularly. 
 
 - **`hooks`**: The hooks folder contains custom React hooks that are used throughout the project. These hooks can encapsulate common functionality, such as fetching data, managing state, or interacting with APIs, and make it reusable across different components. By organizing them in this folder, it's easier to maintain and update the logic shared across the application.
