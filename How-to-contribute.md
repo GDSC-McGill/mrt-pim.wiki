@@ -1,3 +1,15 @@
+## Client Server Architecture
+
+In this project, we adhere to a client-server architecture to separate concerns and ensure a modular and scalable application structure. Here's an overview of each component's role in the architecture:
+
+- **`Client (Next.js Frontend):`** The client is responsible for rendering the user interface and handling user interactions. It's built using Next.js, a React framework that enables server-side rendering and static site generation for faster load times and improved SEO.
+
+- **`Hooks:`** Hooks are used as an intermediary layer between the client and server actions. They encapsulate work and logic, such as data fetching or state management, and provide a way to reuse this logic across different components.
+
+- **`Server Actions (Controllers):`** Server actions, also known as controller methods, are responsible for handling requests from the client. They act as an interface between the client and the services, processing inputs, calling the appropriate service methods, and returning responses to the client.
+
+- **`Services:`** Services contain the business logic of the application. They are responsible for performing operations such as data manipulation, communication with external APIs, and database interactions. Services are called by server actions and provide a way to encapsulate and reuse business logic throughout the application.
+
 ## Code Structure :file_folder:
 
 ### Prisma
