@@ -5,7 +5,7 @@
 Welcome to the mrt-pim wiki! This project is the first of many projects
 in collaboration with other McGill University Clubs. In this case, we will
 be working hand in hand with the [MRT](https://www.mcgillrocketteam.com/) (Mcgill Rocket Team 🚀) club to create an
-inventory manager for all their printed circuit board's components :circle.
+inventory manager for all their printed circuit board's components 🖱️  .
 
 The GDSC Executive team would also like to express our appreciation and gratitude
 to whoever is willing to dedicate hours of their free time towards building this project.
