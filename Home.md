@@ -23,7 +23,7 @@ To develop the inventory management web application for the McGill rocket team, 
 
 ### Technology Stack 💻 
 
-- **Frontend and Backend**: We are using **[Next.js](https://nextjs.org/docs)**, a React framework that enables server-side rendering and static site generation, to build both the frontend and backend of our application. This allows for a seamless full-stack development experience.
+- **Frontend and Backend**: We are using **[Next.js](https://nextjs.org/docs)**, a React framework that combines server-side and client-side rendering techniques, to build both the frontend and backend of our application. This allows for a seamless full-stack development experience.
 - **Database**: For our database, we are using **[PostgreSQL](https://www.postgresql.org/docs/)**, a powerful open-source relational database that offers reliability, performance, and advanced features.
 - **ORM**: To interact with the database, we are using **[Prisma ORM](https://www.prisma.io/docs/)**. Prisma provides a type-safe and easy-to-use interface for querying and manipulating data in TypeScript.
 - **Authentication**: For handling user authentication, we are integrating **[NextAuth.js](https://next-auth.js.org/getting-started/introduction)**, which simplifies building secure authentication flows in Next.js applications.
