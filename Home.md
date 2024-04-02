@@ -33,6 +33,6 @@ To develop the inventory management web application for the McGill rocket team, 
 
 - **TypeScript**: The entire application is being developed in **[TypeScript](https://www.typescriptlang.org/docs/)**, ensuring type safety and better developer experience.
 - **Version Control**: We are using **[Git](https://git-scm.com/doc)** for version control, with the codebase hosted on **[GitHub](https://docs.github.com/en)**. This allows for collaborative development and easy tracking of changes.
-- Workflow: We will use a subset if Gitflow development workflow.
+- **Workflow**: We will use a subset if Gitflow development workflow.
 - **Code Reviews**: All code changes are subject to peer review before merging, ensuring code quality and consistency.
 - **Continuous Integration/Continuous Deployment (CI/CD)**: We are implementing CI/CD pipelines to automate testing and deployment, enabling faster and more reliable releases.
