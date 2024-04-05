@@ -1,3 +1,7 @@
+# PCB Inventory Manager (PIM)
+
+### Google Developer Student Club | McGill Rocket Team
+
 ## Introduction 🥇 
 
 ![image](https://github.com/GDSC-McGill/mrt-pim/assets/45018625/6e3d5ca0-02f3-497c-a4cf-a900068684ce)
@@ -21,14 +25,6 @@ The primary goal of this project is to develop a comprehensive inventory managem
 
 To develop the inventory management web application for the McGill rocket team, we are utilizing a modern technology stack and following best practices to ensure a robust and user-friendly application.
 
-### Technology Stack 💻 
-
-- **Frontend and Backend**: We are using **[Next.js](https://nextjs.org/docs)**, a React framework that combines server-side and client-side rendering techniques, to build both the frontend and backend of our application. This allows for a seamless full-stack development experience.
-- **Database**: For our database, we are using **[PostgreSQL](https://www.postgresql.org/docs/)**, a powerful open-source relational database that offers reliability, performance, and advanced features.
-- **ORM**: To interact with the database, we are using **[Prisma ORM](https://www.prisma.io/docs/)**. Prisma provides a type-safe and easy-to-use interface for querying and manipulating data in TypeScript.
-- **Authentication**: For handling user authentication, we are integrating **[NextAuth.js](https://next-auth.js.org/getting-started/introduction)**, which simplifies building secure authentication flows in Next.js applications.
-- **UI Components**: For the user interface, we are leveraging **[shadcn/ui](https://ui.shadcn.com/docs)**, a React component library that provides a set of pre-designed components for building beautiful and responsive interfaces.
-
 ### Development Approach 👷🏽 
 
 - **TypeScript**: The entire application is being developed in **[TypeScript](https://www.typescriptlang.org/docs/)**, ensuring type safety and better developer experience.
@@ -36,3 +32,99 @@ To develop the inventory management web application for the McGill rocket team, 
 - **Workflow**: We will use a subset/flavour of Gitflow development workflow.
 - **Code Reviews**: All code changes are subject to peer review before merging, ensuring code quality and consistency.
 - **Continuous Integration/Continuous Deployment (CI/CD)**: We are implementing CI/CD pipelines to automate testing and deployment, enabling faster and more reliable releases.
+
+### Technology Stack 💻 
+
+- **Frontend and Backend**: We are using **[Next.js](https://nextjs.org/docs)**, a React framework that combines server-side and client-side rendering techniques, to build both the frontend and backend of our application. This allows for a seamless full-stack development experience.
+- **Database**: For our database, we are using **[PostgreSQL](https://www.postgresql.org/docs/)**, a powerful open-source relational database that offers reliability, performance, and advanced features.
+- **ORM**: To interact with the database, we are using **[Prisma ORM](https://www.prisma.io/docs/)**. Prisma provides a type-safe and easy-to-use interface for querying and manipulating data in TypeScript.
+- **Authentication**: For handling user authentication, we are integrating **[Auth.js](https://authjs.dev/)**, which simplifies building secure authentication flows in Next.js applications.
+- **UI Components**: For the user interface, we are leveraging **[shadcn/ui](https://ui.shadcn.com/docs)**, a React component library that provides a set of pre-designed components for building beautiful and responsive interfaces.
+
+## Architecture
+This application is designed with a simple architecture, single server with client (browser) to server communication.
+Features in NextJs allow us to combine both server side and client side rendering techniques, facilitate communication between browser and server using server actions,
+leverage server side rendering to fetch data on the server (before reaching the browser).
+
+
+## Start Developing
+### Development environment
+
+#### Operating System
+We recommend that you develop with Linux or MacOS.
+If you have Windows, we recommend using WSL ([https://learn.microsoft.com/en-us/windows/wsl/install](https://learn.microsoft.com/en-us/windows/wsl/install)).
+You may still use Windows if you would like because Nodejs is cross platform.
+
+
+#### System dependencies
+
+- Nodejs v20 ([https://nodejs.org/en](https://nodejs.org/en))
+
+One of the following:
+- Docker Desktop ([https://www.docker.com/](https://www.docker.com/))
+
+- A local installation of postgresql ([https://www.postgresql.org/](https://www.postgresql.org/))
+
+
+#### Application credentials
+This application will use email based authentication. You can generate google credentials for development:
+
+- Step 1: Navigate to your google account ([https://myaccount.google.com/](https://myaccount.google.com/))
+- Step 2: Click on security
+- Step 3: Click on 2 step verification
+- Step 4: Scroll down and click on App passwords
+- Step 5: Generate an app password
+- Step 6: Add app password to .env
+
+#### Environment variables
+
+Create a file named `.env` in the root directory of the git repository. Fill in the blanks from the file named `example.env`
+
+#### Npm dependencies
+
+Run `npm install` in the root directory of the git repository.
+
+
+#### Generate code (prisma client)
+
+Run `npx prisma generate`
+
+### Run the application
+#### Run Database
+If you wish to use docker to run a postgres service, simply run `docker compose up` in the root directory of the git repository (see `compose.yml`).
+
+If you are running a local installation of postgresql, ensure the service is running on port 5432 (otherwise ensure the .env is the same port as your service)
+
+#### Migrate Database schema
+
+Run `npx prisma db push` or `npx prisma db push --force-reset` to force
+
+#### View database through Adminer DBMS (if running database through docker)
+
+- Visit [http://localhost:8081](http://localhost:8081)
+- Choose postgres as the system
+- 'db' as the server
+- 'postgres' as username and 'admin' as password (corresponds to compose.yml)
+
+
+#### Run the NextJs Application
+Run `npm run dev` in the root directory of the git repository
+
+
+## Contacts
+### Project Leads
+- Gianluca Piccirillo | gianluca.piccirillo@mail.mcgill.ca
+- Nabil Amimer | nabil.amimer@mail.mcgill.ca
+- Sasha Denouvilliez-Pech | sasha.denouvilliez-pech@mail.mcgill.ca
+
+### Product Owner
+Nardo Jean Gilles | nardo.jeangilles@mail.mcgill.ca
+
+### Administrator
+
+Matthew Cabral | matthew.cabral@mail.mcgill.ca
+
+### Contributors
+The GDSC community, join the discord ([https://discord.gg/qySD3XyzMq](https://discord.gg/qySD3XyzMq))
+
+Contact the administrator to join the team!
