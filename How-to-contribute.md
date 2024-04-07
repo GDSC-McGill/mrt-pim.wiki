@@ -58,7 +58,7 @@ The src folder is the core of the application. It contains all the code for cont
 
 - **`errors`**: This folder will contain all the errors that can be thrown in the project. Defining project specific errors can be quite useful in order to organize the log of the application. Everyone should be aware of the different types of errors that can happen and how to mitigate them. ⚠️ Therefore make sure to look at this folder regularly. 
 
-- **`hooks`**: The hooks folder contains custom React hooks that are used throughout the project. These hooks can encapsulate common functionality, such as fetching data, managing state, or interacting with APIs, and make it reusable across different components. By organizing them in this folder, it's easier to maintain and update the logic shared across the application.
+- **`hooks`**: The hooks folder contains custom React hooks that are used throughout the project. These hooks can encapsulate common functionality, such as fetching data, managing state, or interacting with APIs, and make it reusable across different components. By organizing them in this folder, it's easier to maintain and update the logic shared across the application. Note that hooks are always called client side.
 
 - **`services`**: The services folder is where you'll find the business logic of the application. This can include functions and classes that interact with external APIs, handle data processing, or manage other core functionalities of the app. Organizing these operations into services helps keep the codebase clean and separates concerns, making it easier to test and maintain.
 
