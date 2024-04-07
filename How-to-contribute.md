@@ -19,7 +19,7 @@ The project is divided in **Milestones** as can be seen on the issues tab. Visit
 
 In this project, we adhere to a client-server architecture to separate concerns and ensure a modular and scalable application structure. Here's an overview of each component's role in the architecture:
 
-- **`Client (Next.js Frontend):`** The client is responsible for rendering the user interface and handling user interactions. It's built using Next.js, a React framework that enables client-side and server side rendering
+- **`Client (Next.js Frontend):`** The client is responsible for rendering the user interface and handling user interactions. It's built using Next.js, a React framework that enables client-side and server side rendering.
 
 - **`Hooks:`** Hooks are used as an intermediary layer between the client and server actions. They encapsulate work and logic, such as data fetching or state management, and provide a way to reuse this logic across different components.
 
