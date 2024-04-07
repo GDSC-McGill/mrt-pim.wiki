@@ -46,7 +46,7 @@ The src folder is the core of the application. It contains all the code for cont
 
 - **`app`**: This corresponds to the app directory as documented on the NextJs documentation page. Its structure is explained in detail over there so please, take the time to read up. 📖 
 
-- **`components`**: The components section contains another folder called `lib/ui` and in there we can find all the **`shadcn/ui`** components that were installed and used in this project. 
+- **`components`**: The components folder contains all the UI, feature and section components. The components section contains another folder called `lib/ui` and in there we can find all the **`shadcn/ui`** components that were installed and used in this project. 
 
 🔴 **Before installing a new component, make sure that it is not present in the directory.** 🔴 
 
