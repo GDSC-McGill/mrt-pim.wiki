@@ -38,7 +38,7 @@ The `prisma` directory is integral to our database operations, containing the sc
 
 ### Public Folder
 
-folder in a Next.js project is designated for static files. Anything you put in this folder can be accessed directly via the URL, without the need for server-side processing. Here's a detailed look:
+The `public` folder in a Next.js project is designated for static files. Anything you put in this folder will be served statically.
 
 ### SRC
 
