@@ -23,7 +23,7 @@ In this project, we adhere to a client-server architecture to separate concerns 
 
 - **`Hooks:`** Hooks are used to encapsulate client side logic, such as data fetching or state management, and provide a way to reuse this logic across different components. Typically, hooks use a React hook in its implementation (like useState).
 
-- **`Server Actions (Controllers):`** Server actions, also known as controller methods, are responsible for handling requests from the client. They act as an interface between the client and the services, processing inputs, calling the appropriate service methods, and returning responses to the client.
+- **`Server Actions (Controllers):`** Server actions, (in our case) also known as controller methods, are responsible for handling requests from the client. They act as an interface between the client and the services, processing inputs, calling the appropriate service methods, and returning responses to the client. Server actions 'become' http request handlers internally, which serves as a powerful tool for single server web applications.
 
 - **`Services:`** Services contain the business logic of the application. They are responsible for performing operations such as data manipulation, communication with external APIs, and database interactions. Services are called by server actions and provide a way to encapsulate and reuse business logic throughout the application.
 
