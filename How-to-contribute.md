@@ -48,7 +48,7 @@ The src folder is the core of the application. It contains all the code for cont
 
 - **`components`**: The components folder contains all the UI, feature and section components. The components folder contains another folder called `lib/ui` and in there we can find all the **`shadcn/ui`** components that were installed and used in this project. 
 
-🔴 **Before installing a new component, make sure that it is not present in the directory.** 🔴 
+🔴 **Before adding a new shadcn component, make sure that it is not present in the directory.** 🔴 
 
 - **`configuration`**: The configuration folder contains all configuration files for current dependencies (nextAuth, prisma) and future dependencies that will be installed in this project. Go take a look at the current files in there to better understand how prisma and nextAuth are setup. 
 
