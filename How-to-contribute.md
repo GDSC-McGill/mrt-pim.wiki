@@ -21,7 +21,7 @@ In this project, we adhere to a client-server architecture to separate concerns 
 
 - **`Client (Next.js Frontend):`** The client is responsible for rendering the user interface and handling user interactions. It's built using Next.js, a React framework that enables client-side and server side rendering.
 
-- **`Hooks:`** Hooks are used as an intermediary layer between the client and server actions. They encapsulate work and logic, such as data fetching or state management, and provide a way to reuse this logic across different components.
+- **`Hooks:`** Hooks are used to encapsulate client side logic, such as data fetching or state management, and provide a way to reuse this logic across different components. Typically, hooks use a React hook in its implementation (like useState).
 
 - **`Server Actions (Controllers):`** Server actions, also known as controller methods, are responsible for handling requests from the client. They act as an interface between the client and the services, processing inputs, calling the appropriate service methods, and returning responses to the client.
 
