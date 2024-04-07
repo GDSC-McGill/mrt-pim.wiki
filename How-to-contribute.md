@@ -10,9 +10,7 @@ The project is divided in **Milestones** as can be seen on the issues tab. Visit
 1. Make sure to look at dependant issues before start one ⚠️ 
 2. Make sure to look at similar code before starting an issue to see how it was done before. Code consistency is very important. 
 3. When you're ready to merge your changes, create a pull request and request a review from a codeowner or another team member. Make sure your PR description clearly outlines the changes and links back to the original issue.
-4. Make sure to limit the number of commits (ideally one meaningful commit) and follow [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/)
-
-![image](https://github.com/GDSC-McGill/mrt-pim/assets/45018625/0826dd42-ab3a-4e90-b9c6-4b73a29b8788)
+4. Make sure to limit the number of commits (ideally one meaningful commit) and follow [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/). Importantly the prefixes: feat, fix, build, chore, ci, docs, style, refactor
 
 
 ## Client Server Architecture 🌲 
