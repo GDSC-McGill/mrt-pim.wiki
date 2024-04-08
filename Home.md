@@ -48,6 +48,7 @@ leverage server side rendering to fetch data on the server (before reaching the 
 
 
 ## Start Developing
+Please see this document for some important notes (https://github.com/GDSC-McGill/mrt-pim/wiki/How-to-contribute)
 ### Development environment
 
 #### Operating System
