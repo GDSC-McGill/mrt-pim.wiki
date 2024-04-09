@@ -77,6 +77,8 @@ This application will use email based authentication. You can generate google cr
 - Step 5: Generate an app password
 - Step 6: Add app password to .env
 
+>If you do not see app passwords in this section, try to search for 'App passwords' in the search bar of your google account
+
 #### Environment variables
 
 Create a file named `.env` in the root directory of the git repository. Fill in the blanks from the file named `example.env`
